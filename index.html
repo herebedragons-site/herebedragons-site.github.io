@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore everything Here Be Dragons has to offer about all things dragon.">
 
     <link rel="stylesheet" href="reset.css">
     <link rel="stylesheet" href="style.css">
@@ -18,7 +19,7 @@
     <title>Home | Here Be Dragons</title>
 </head>
 <body>
-    <nav class="desktop-nav">
+    <nav class="desktop-nav" id="nav-change2">
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
@@ -40,22 +41,24 @@
         </ul>
     </nav>
     <nav class="nav-menu" id="nav-change">
-        <a href="index.html" class="nav-icon"><i class="fa-solid fa-dragon"></i></a>
+        <a href="index.html" class="nav-icon" aria-label="Home"><i class="fa-solid fa-dragon"></i></a>
         <span onclick="openNav()">&#9776;</span>
     </nav>
     <header class="hero" id="home-hero">
-            <h1>Here Be Dragons</h1>
-            <p>Legends made real</p>
-            <a href="dragons.html" class="pri-btn">Learn More</a>
+        <h1>Here Be Dragons</h1>
+        <p>Legends made real</p>
+        <a href="dragons.html" class="pri-btn">Learn More</a>
     </header>
     <main>
         <!---------- section 1 ---------->
-        <div class="main-text">
-            <h2><span class="highlight">Dragons</span> have captured our imaginations for centuries.</h2>
-            <p>From towering peaks of mountain ranges to the depths of the sea, dragons are a widespread species, inhabiting nearly every continent and ocean.</p>
-            <p>These creatures come in various unique forms, featured in folklore and numerous myths. Cultures, no matter how far apart, are united in their legends of the same animal.</p>
-            <p>Here, you will find an overview of some well-known species, general behaviors, physical descriptions, and more.</p>
-            <!-- <a href="dragons.html" class="pri-btn">Read More</a> -->
+        <div class="sect1 overlap">
+            <div class="sect1-img"><img src="assets/dragons3v3.png" alt="Silhouettes of two dragons flying over foggy mountains."></div>
+            <div class="main-text">
+                <h2><span class="highlight">Dragons</span> have captured our imaginations for centuries.</h2>
+                <p>From towering peaks of mountain ranges to the depths of the sea, dragons are a widespread species, inhabiting nearly every continent and ocean.</p>
+                <p>These creatures come in various unique forms, featured in folklore and numerous myths. Cultures, no matter how far apart, are united in their legends of the same animal.</p>
+                <p>Here, you will find an overview of some well-known species, general behaviors, physical descriptions, and more.</p>
+            </div>
         </div>
         <!---------- end section 1 ---------->
 
@@ -68,7 +71,7 @@
                 </a>
                 <a href="categories.html" class="big-btn2">
                     <p>Categories</p>
-                    <img src="assets/dragon_clouds.svg" alt="">
+                    <img src="assets/dragon_snake2.svg" alt="">
                 </a>
             </div>
             <div class="sect2-text">
@@ -101,9 +104,9 @@
             <a href="#">contact@herebedragons.com</a>
         </div>
         <div class="socials">
-            <a href="twitter.com"><i class="fa-brands fa-twitter"></i></a>
-            <a href="instagram.com"><i class="fa-brands fa-instagram"></i></a>
-            <a href="youtube.com"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://twitter.com/" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
         </div>
     </footer>
 </body>

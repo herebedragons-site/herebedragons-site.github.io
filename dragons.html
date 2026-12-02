@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about dragon features, distribution, behavior, and more in a general overview.">
 
     <link rel="stylesheet" href="reset.css">
     <link rel="stylesheet" href="style.css">
@@ -18,7 +19,7 @@
     <title>Dragons | Here Be Dragons</title>
 </head>
 <body>
-    <nav class="desktop-nav">
+    <nav class="desktop-nav" id="nav-change2">
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
@@ -40,49 +41,51 @@
         </ul>
     </nav>
     <nav class="nav-menu" id="nav-change">
-        <a href="index.html" class="nav-icon"><i class="fa-solid fa-dragon"></i></a>
+        <a href="index.html" class="nav-icon" aria-label="Home"><i class="fa-solid fa-dragon"></i></a>
         <span onclick="openNav()">&#9776;</span>
     </nav>
     <header class="hero" id="dragons-hero">
-            <h1>Dragons: Basic Info</h1>
-            <p>The term "dragon" refers to serpentine, reptilian creatures, consisting of several orders and species. Many are famous for their flight or fire-breathing ability.</p>
-            <div class="sect-btns">
-                <a href="#drag-desc" class="pri-btn">Description</a>
-                <a href="#drag-dist" class="pri-btn">Distribution</a>
-                <a href="#drag-behav" class="pri-btn">Behavior</a>
-                <a href="#species" class="pri-btn">Noteworthy Species</a>
-                <a href="#factvsfiction" class="pri-btn">Fact vs Fiction</a>
-            </div>
+        <h1>Dragons: Basic Info</h1>
+        <p>The term "dragon" refers to serpentine, reptilian creatures, consisting of several orders and species. Many are famous for their flight or fire-breathing ability.</p>
+        <div class="sect-btns">
+            <a href="#drag-desc" class="pri-btn">Description</a>
+            <a href="#drag-dist" class="pri-btn">Distribution</a>
+            <a href="#drag-behav" class="pri-btn">Behavior</a>
+            <a href="#species" class="pri-btn">Noteworthy Species</a>
+            <a href="#factvsfiction" class="pri-btn">Fact vs Fiction</a>
+        </div>
     </header>
     <main>
         <!---------- description ---------->
-        <div id="drag-desc">
+        <div id="drag-desc" class="overlap">
             <div class="main-text">
                 <h2>Description</h2>
-                    <p>Dragons are similar to reptiles, with long bodies and scales (usually) in a wide range of colors and sizes. They can have one pair of wings and one pair of legs, two pairs of legs/fins, one pair of legs/fins, or no limbs at all. The majority of species have claws, horns, spikes, or natural armor.</p>
-                    <p>Though dragons are under the class Reptilia, they belong to their own order: <strong class="highlight">Dracos</strong>. This is separate from lizards, snakes, and turtles. Within this order are five families: wyverns, drakes, sea serpents, wyrms, and true dragons.</p>
+                <p>Dragons are similar to reptiles, with long bodies and scales (usually) in a wide range of colors and sizes. They can have one pair of wings and one pair of legs, two pairs of legs/fins, one pair of legs/fins, or no limbs at all. The majority of species have claws, horns, spikes, or natural armor.</p>
+                <p>Though dragons are under the class Reptilia, they belong to their own order: <strong class="highlight">Dracos</strong>. This is separate from lizards, snakes, and turtles. Within this order are five families: wyverns, drakes, sea serpents, wyrms, and true dragons.</p>
             </div>
-            <img src="assets/dragon17.jpg" alt="Photorealistic dragon's head, with brown and orange coloration.">
+            <video controls poster="assets/dragon-thumbnail.png" src="assets/dragon.mp4" title="A dragon in flight." aria-label="A dragon in flight."></video>
         </div>
         <!---------- end description ---------->
 
         <!---------- distribution ---------->
         <div id="drag-dist" class="main-text">
             <h2>Distribution</h2>
-            <div class="col-1">
-                <p>Dragons inhabit almost every biome and environment. This includes:</p>
-                <ul>
-                    <li>Forests</li>
-                    <li>Oceans</li>
-                    <li>Deserts</li>
-                    <li>Grasslands</li>
-                    <li>Mountains</li>
-                </ul>
-            </div>
-            <div class="col-2">
-                <p>However, in recent centuries, dragons have been on a steady decline due to habitat loss, human activity, a decrease in food availability, and poaching. Luckily, many <strong>conservation efforts</strong> are working hard to preserve endangered species.</p>
-                <blockquote>"Dragons are essential to the environment for indirectly shaping the land. By regulating prey numbers, dragons allow other plants and animals to flourish in a <strong>domino effect</strong>—impacting birds, fish, and even butterflies."
-                <br><em>— 4Dragons Conservatory</em></blockquote>
+            <div class="dist-content">
+                <div class="col-1">
+                    <p>Dragons inhabit almost every biome and environment. This includes:</p>
+                    <ul>
+                        <li>Forests</li>
+                        <li>Oceans</li>
+                        <li>Deserts</li>
+                        <li>Grasslands</li>
+                        <li>Mountains</li>
+                    </ul>
+                </div>
+                <div class="col-2">
+                    <p>However, in recent centuries, dragons have been on a steady decline due to habitat loss, human activity, a decrease in food availability, and poaching. Luckily, many <strong>conservation efforts</strong> are working hard to preserve endangered species.</p>
+                    <blockquote>"Dragons are essential to the environment for indirectly shaping the land. By regulating prey numbers, dragons allow other plants and animals to flourish in a <strong>domino effect</strong>—impacting birds, fish, and even butterflies."
+                    <br><em>— 4Dragons Conservatory</em></blockquote>
+                </div>
             </div>
         </div>
         <!---------- end distribution ---------->
@@ -92,11 +95,11 @@
             <div class="main-text">
                 <h2>Behavior</h2>
                 <p>Across the various dragon species, behavior varies. Generally, dragons are cautious and elusive, preferring to avoid humans, and some even fear people outright.</p>
-                <p>Their complex brains put them on par with birds and mammals, with a few species being intelligent enough to deploy hunting strategies.</p>
+                <p>Their complex brains put them on par with birds and mammals, with a few species intelligent enough to deploy hunting strategies.</p>
                 <p>Dragons occupy several predatory niches, from pack hunters to solo or apex predators. They have the capacity to socialize and form <strong>close bonds</strong>, or remain solitary.</p>
                 <p>Contrary to popular belief, dragons are not bloodthirsty, but are highly aggressive when defending their young or their territory, which can span hundreds of miles for larger species. It is best to leave the area if there are signs of dragon activity (scorch marks, talon gouges, scale sheds, etc). <strong>Many dragons are extremely dangerous.</strong></p>
             </div>
-            <img src="assets/dragon23.jpg" alt="A small, orange dragon with its wings spread and jaws open.">
+            <div class="behav-img"><img src="assets/dragon17.jpg" alt="Photorealistic dragon's head, with brown and orange coloration."></div>
         </div>
         <!---------- end behavior ---------->
 
@@ -105,23 +108,23 @@
             <h2>Noteworthy Species</h2>
             <div class="cards">
                 <div class="card">
-                    <img src="assets/green-dragon.png" alt="Coast of Cape Town, South Africa on a sunny day.">
+                    <img src="assets/green-dragon.png" alt="A green dragon.">
                     <div>
                         <h3>Common Green Dragon</h3>
                         <p>When someone uses the word "dragon," they are likely referring to the common green dragon, classified as a true dragon.</p>
-                        <p>This species was the most prolific across Europe, named for their green coloration. The green dragon is a mid-sized animal for their class, though this has been exaggerated in many stories. Due to their numbers, they were prevalent in European folklore.</p>
+                        <p>This species was the most prolific across Europe, named for their green coloration. The green dragon is a mid-sized animal for its class, though this has been exaggerated in many stories. Due to their numbers, they were prevalent in European folklore.</p>
                     </div>
                 </div>
                 <div class="card">
-                    <img src="assets/banded-wyrm.png" alt=" Sign that says 'Welcome to Wales.'">
+                    <img src="assets/banded-wyrm.png" alt="A small, brown wingless dragon with horns, two front legs, and a striped tail.">
                     <div>
                         <h3>Banded Wyrm</h3>
-                        <p>At a mere three to four inches in length, this dragon is the smallest species of dragon discovered, found in New Guinea. They can fit in the palm of your hand and could be confused for lizards if not for their small horns and two legs.</p>
-                        <p> The banded wyrm is named for the bold black stripes along their tails. Their diet mainly consists of insects, snails, and  frogs.</p>
+                        <p>At a mere three to four inches in length, this dragon is the smallest species of dragon discovered, found in New Guinea. It fits in a person's hand and is occasionally kept as an exotic pet, though it is known to be difficult.</p>
+                        <p> The banded wyrm is named for the bold black stripes along its tail. Its diet mainly consists of slugs, frogs, worms, grubs, and other insects.</p>
                     </div>
                 </div>
                 <div class="card">
-                    <img src="assets/dragon.jpg" alt=" Sign that says 'Welcome to Wales.'">
+                    <img src="assets/dragon.jpg" alt="A black dragon with its wings spread, preparing to land.">
                     <div>
                         <h3>Eurasian Mountain Dragon</h3>
                         <p>This dragon, also classified as a true dragon, is the largest dragon species in the world, almost as large as a small aircraft and able to look a giraffe in the eye. They inhabit mountains and extensive mountain ranges.</p>
@@ -163,9 +166,9 @@
             <a href="#">contact@herebedragons.com</a>
         </div>
         <div class="socials">
-            <a href="twitter.com"><i class="fa-brands fa-twitter"></i></a>
-            <a href="instagram.com"><i class="fa-brands fa-instagram"></i></a>
-            <a href="youtube.com"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://twitter.com/" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
         </div>
     </footer>
 </body>

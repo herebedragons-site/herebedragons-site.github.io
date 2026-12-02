@@ -1,7 +1,3 @@
-/* 
-font-family: 'Google Sans Flex', sans-serif;
-*/
-
 /************* general *************/
 :root{
     --primary: #F5F3EF;
@@ -28,16 +24,27 @@ a{
 a:hover{
     color: var(--accent1);
 }
-h1, h2, h3, h4, h5, h6{
+main a{
+    font-weight: 400;
+}
+main a:hover{
+    background-color: var(--accent2);
+    color: var(--secondary);
+}
+h1, h2{
     font-family: 'bluu_nextbold', 'rakkas', 'Times New Roman', Times, serif;
+    font-weight: normal;
 }
 h2{
-    font-weight: normal;
     letter-spacing: 0.1rem;
     line-height: 2rem;
 }
-p:not(.big-btns p, footer p), ul, blockquote{
+p:not(.big-btns p, footer p, .hero p), ul, blockquote, form{
     font-size: 0.9rem;
+}
+.overlap{
+    margin: auto;
+    max-width: 90rem;
 }
 /***** buttons *****/
 button{
@@ -98,11 +105,11 @@ nav a{
     padding: .5rem;
     text-decoration: none;
     text-transform: uppercase;
+    transition: all .3s ease;
     width: 75%;
 }
 nav a:hover{
     color: var(--accent2);
-    transition: all .3s ease;
 }
 .color-change{
     background-color: var(--secondary);
@@ -119,22 +126,23 @@ nav a:hover{
 }
 .nav-icon{
     color: var(--tertiary);
-    font-size: 1.5rem;
+    font-size: 1.3rem;
     margin: 0;
-    padding: 0.5rem 1.2rem;
+    padding: 0.4rem 1.1rem;
     width: fit-content;
 }
 .nav-menu span{ /* menu icon */
     color: var(--tertiary);
     cursor: pointer;
-    font-size: 2rem;
-    padding: 0.5rem 1rem;
+    font-size: 1.5rem;
+    padding: 0.4rem 1rem;
+    transition: all .3s ease;
 }
 .sidenav{
     background-color: rgba(30, 30, 30, 0.7);
     backdrop-filter: blur(10px);
     height: 100%;
-    overflow-x: hidden;
+    overflow-x: clip;
     padding-top: 4rem;
     position: fixed;
     right: 0;
@@ -155,7 +163,6 @@ nav a:hover{
 }
 .nav-icon:hover, .nav-menu span:hover{
     color: var(--accent2);
-    transition: all .3s ease;
 }
 .closebtn:hover{
     color: var(--tertiary);
@@ -209,12 +216,15 @@ footer a:hover{
     flex-direction: column;
     gap: 2rem;
     justify-content: center;
+    margin-bottom: 3rem;
     min-height: 30rem;
     padding: 2rem;
 }
 .hero::before{
     position: absolute;
-    height: 120%;
+    height: 110%;
+    max-height: 40rem;
+    top: 0;
 	width: 100%;
 	z-index: -1;
 }
@@ -237,26 +247,16 @@ footer a:hover{
 }
 .hero p{
     color: var(--primary);
-    font-size: 1.1rem;
+    font-size: .9rem;
     font-weight: 200;
     letter-spacing: .3rem;
     text-transform: uppercase;
 }
 
 /***** section 1 *****/
-/* use for desktop */
-/* .main-text{
-    align-items: flex-start;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.6)), url(assets/dragons2v3.png);
-    background-position: center top;
-    background-repeat: no-repeat;
-	background-size: cover;
-    color: var(--primary);
-    display: flex;
-    flex-direction: column;
-    gap: .5rem;
-    padding: 2rem;
-} */
+.sect1-img{
+    display: none;
+}
 .main-text{
     background-color: var(--primary);
     display: flex;
@@ -336,7 +336,7 @@ footer a:hover{
 }
 .big-btn2 img{
     opacity: 0.12;
-    width: 125%;
+    width: 115%;
 }
 .big-btn1:hover, .big-btn2:hover, .big-btn1:focus, .big-btn2:focus{
     background-color: #f2e4c83e;
@@ -347,10 +347,10 @@ footer a:hover{
 /***** section 3 *****/
 .sect3{
     background-color: var(--tertiary);
-    background-image: linear-gradient(rgba(242, 230, 201, 0.6), rgba(242, 230, 201, 0.6)), url(assets/dragon3.svg);
-    background-position: 50% 25%;
+    background-image: linear-gradient(rgba(242, 230, 201, 0.75), rgba(242, 230, 201, 0.75)), url(assets/dragon3.svg);
+    background-position: 40% 25%;
     background-repeat: no-repeat;
-	background-size: 125%;
+	background-size: 120%;
     padding: 3.5rem 2rem;
     text-align: center;
 }
@@ -374,14 +374,14 @@ footer a:hover{
     background-color: var(--tertiary);
     border-radius: 100px;
     display: flex;
-    font-size: .9rem;
+    font-weight: 500;
     outline: 2px solid var(--secondary);
+    transition: all .3s ease;
 }
 .news-form input[type="email"]{
     background-color: transparent;
     border: none;
     color: var(--secondary);
-    font-weight: 600;
     letter-spacing: 0.1rem;
     outline: none;
     padding: .5rem 1rem;
@@ -390,10 +390,10 @@ footer a:hover{
 }
 .news-form:has(input[type="email"]:focus){
     outline: 2px solid var(--accent1);
-    transition: all .3s ease;
 }
 .news-form input::placeholder{
     color: var(--accent3);
+    font-weight: 600;
 }
 .news-form input[type="submit"]{
     background-color: var(--primary);
@@ -401,17 +401,16 @@ footer a:hover{
     border-radius: 100px;
     color: var(--secondary);
     cursor: pointer;
-    font-weight: 500;
     letter-spacing: 0.1rem;
     outline: 2px solid var(--secondary);
     padding: .8rem 1rem;
     text-transform: uppercase;
+    transition: all .3s ease;
     z-index: 1;
 }
-.news-form input[type="submit"]:hover{
+.news-form input[type="submit"]:hover, .contact-form input[type="submit"]:hover{
     background-color: var(--secondary);
     color: var(--primary);
-    transition: all .3s ease;
 }
 
 /************* end home *************/
@@ -427,7 +426,7 @@ footer a:hover{
     content: "";
     filter: brightness(50%) saturate(1.5);
 }
-#dragons-hero p{
+#dragons-hero p, #conservation-hero p{
     letter-spacing: .05rem;
     font-weight: 300;
     text-align: center;
@@ -447,7 +446,7 @@ footer a:hover{
 }
 
 /***** description, distribution, behavior *****/
-#drag-desc, #drag-behav{
+#drag-desc, #drag-behav, .cons-sect1, .cons-sect2{
     display: flex;
     flex-direction: column;
 }
@@ -463,7 +462,7 @@ footer a:hover{
 #drag-dist ul{
     margin: 0 1.5rem;
 }
-#drag-dist ul li::marker{
+#drag-dist ul li::marker, .abt-sect2 ul li::marker{
     color: var(--accent2);
     font-size: 0.8rem;
 }
@@ -477,6 +476,11 @@ footer a:hover{
 #drag-dist p{
     margin-bottom: .5rem;
 }
+.dist-content{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
 .col-1 strong, .col-2 strong{
     font-weight: bold;
 }
@@ -485,6 +489,10 @@ blockquote{
     border: 2px solid var(--accent1);
     margin: 1.5rem 0 .5rem;
     padding: 1rem 1.2rem;
+}
+/***** behavior *****/
+.behav-img img{
+    width: 100%;
 }
 
 /***** species *****/
@@ -519,7 +527,7 @@ blockquote{
     padding: 1rem 1.25rem;
 }
 
-/***** species *****/
+/***** fact vs fiction *****/
 #factvsfiction{
     gap: 1rem;
 }
@@ -545,11 +553,626 @@ blockquote{
     filter: brightness(60%) saturate(1.5);
 }
 
-/***** wyverns *****/
+/***** all categories *****/
 #wyverns, #drakes, #seaserpents, #wyrms, #truedragons{
     display: flex;
     flex-direction: column;
     padding-bottom: 1rem;
 }
+.categories-main img{
+    width: 100%;
+}
 
 /************* end categories *************/
+
+/************* conservation *************/
+#conservation-hero::before{
+    background-attachment: fixed;
+    background-image: url(assets/dragonsv2.png);
+    background-position: center top;
+    background-repeat: no-repeat;
+	background-size: cover;
+    content: "";
+    filter: brightness(50%) saturate(1.5);
+}
+/***** section 1 *****/
+.cons-sect1 img, .cons-sect2 img{
+    width: 100%;
+}
+
+/***** section 2 *****/
+.cons-sect2 table{
+    font-size: .9rem;
+    margin-top: 1rem;
+    overflow: hidden;
+    table-layout: fixed;
+    text-align: center;
+    width: 100%;
+}
+.cons-sect2 table, .cons-sect2 th, .cons-sect2 td{
+    border-collapse: collapse;
+}
+.cons-sect2 td{
+    padding: .5rem;
+}
+.cons-sect2 th{
+    background-color: var(--tertiary);
+    padding: 1rem 0;
+}
+.cons-sect2 th, .cons-sect2 tr{
+    border-bottom: 1px solid var(--accent1);
+}
+.threats-p{
+    padding: .5rem 0;
+}
+.cons-img2-crop{
+    display: none;
+}
+
+/***** section 3 *****/
+.cons-sect3{
+    /* background-color: var(--secondary); */
+    /* background-image: linear-gradient(rgba(245, 243, 239, 0.95), rgba(245, 243, 239, 0.95)), url(assets/dragon-snake.svg);
+    background-position: 75% center;
+    background-repeat: no-repeat;
+	background-size: 125%; */
+    padding-bottom: 2rem;
+}
+.cons-sect3 div{
+    background-color: transparent;
+    /* color: var(--primary); */
+    padding-bottom: 0;
+}
+.cons-sect3 img{
+    margin-top: 1rem;
+}
+
+/***** cta *****/
+#orgs{
+    background-image: linear-gradient(rgba(20, 20, 20, 0.6), rgba(20, 20, 20, 0.6)), url(assets/eggs3.jpg);
+}
+#orgs, .abt-sect2{
+    gap: 1rem;
+    padding: 3rem 2rem;
+}
+#orgs p, #orgs ul, .abt-sect2 p, .abt-sect2 ul{
+    color: var(--primary);
+    letter-spacing: .05rem;
+    font-weight: 300;
+}
+#orgs ul, .abt-sect2 ul{
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    list-style: none;
+    padding-top: 1rem;
+    width: 90%;
+}
+.fill{
+    backdrop-filter: blur(10px);
+    border: 2px solid var(--accent1);
+    color: var(--tertiary);
+    font-weight: 500;
+    letter-spacing: 0.1rem;
+    padding: 0.8rem;
+    text-transform: uppercase;
+}
+/************* end conservation *************/
+
+/************* about *************/
+.plain-header img{
+    display: none;
+}
+.plain-nav{
+    background-color: var(--secondary);
+}
+.plain-header{
+    padding: 2rem 0 0;
+    text-align: center;
+}
+.abt-icons{
+    color: var(--accent3);
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+.abt-icons svg{
+    width: 3rem;
+}
+.abt-sect1, .contact-sect1{
+    padding-top: 1rem;
+    text-align: center;
+}
+.abt-sect2{
+    background-image: linear-gradient(rgba(20, 20, 20, 0.6), rgba(20, 20, 20, 0.6)), url(assets/dragon23.jpg);
+}
+.abt-sect2 ul{
+    list-style: disc;
+    padding: 0 1rem 1rem;
+    text-align: left;
+}
+/************* end about *************/
+
+/************* contact *************/
+.contact-sect1{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 1rem;
+    
+    background-image: linear-gradient(rgba(245, 243, 239, 0.75), rgba(245, 243, 239, 0.75)), url(assets/dragon_snake.svg);
+    background-position: 50% 95%;
+    background-repeat: no-repeat;
+	background-size: 125%;
+}
+.contact-sect1 h2{
+    margin-top: 1rem;
+}
+.contact-sect1 .main-text{
+    background-color: transparent;
+}
+.quill-img{
+    width: 60%;
+}
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+}
+.contact-form input, textarea{
+    background-color: var(--primary);
+    border: 2px solid var(--secondary);
+    margin-top: .2rem;
+    outline: 2px solid transparent;
+    padding: 0.5rem;
+    width: 100%;
+    transition: all .3s ease;
+}
+.contact-form input:focus, textarea:focus{
+    border: 2px solid var(--accent1);
+    outline: transparent;
+    transition: all .3s ease;
+}
+/* .contact-form input::placeholder, .contact-form textarea::placeholder{
+    color: var(--accent3);
+    font-weight: 500;
+    letter-spacing: 0.05rem;
+} */
+.contact-form input[type="submit"]{
+    background-color: var(--tertiary);
+    border: 2px solid var(--secondary);
+    border-radius: 100px;
+    color: var(--secondary);
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 0.1rem;
+    padding: .5rem 1rem;
+    text-transform: uppercase;
+}
+.contact-form label{
+    font-weight: 500;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+}
+.contact-form span{
+    color: var(--accent1);
+    font-weight: bold;
+    padding-left: 2px;
+}
+.contact-sect1 h2, .contact-sect1 form{
+        text-align: left;
+}
+/************* end contact *************/
+
+/************* media queries *************/
+
+/***** tablet *****/
+@media (min-width: 576px){
+
+    /***** home *****/
+    .main-text{
+        padding: 2rem 3rem;
+    }
+    .big-btns{
+        flex-direction: row;
+    }
+    .big-btns a{
+        min-height: 7rem;
+        width: 100%;
+    }
+    .sect3{
+        background-position: 30% 25%;
+        padding: 4rem 2rem;
+    }
+    .sect3 div p{
+        margin-bottom: 2rem;
+    }
+    .news-form{
+        margin: auto;
+        max-width: 25rem;
+    }
+
+    /***** dragons *****/
+    .hero{
+        padding: 3rem;
+    }
+    #dragons-hero::before{
+        background-image: url(assets/dragon10-large.jpg);
+        filter: brightness(60%) saturate(1.5);
+    }
+    #drag-dist{
+        padding: 2rem 3.5rem;
+    }
+    #species{
+        padding: 2rem;
+    }
+    .cards{
+        gap: 2rem;
+    }
+
+    /***** categories *****/
+    .sect-btns{
+        max-width: 75%;
+    }
+
+    /***** conservation *****/
+    #orgs{
+        padding: 3rem 3.5rem;
+    }
+    #orgs ul{
+        max-width: 20rem;
+    }
+
+    /***** contact *****/
+    .quill-img{
+        width: 50%;
+    }
+    .contact-form, .contact-sect1 h2{
+        padding: 0 2rem;
+    }
+    .contact-sect1{
+        background-position: 50% 95%;
+        background-size: 90%;
+    }
+}
+
+/***** desktop *****/
+@media (min-width: 992px){
+
+    /***** general *****/
+    .sidenav, .nav-menu{
+        display: none;
+    }
+    .desktop-nav{
+        display: block;
+    }
+    .desktop-nav li{
+        display: inline-block;
+    }
+    nav a{
+        letter-spacing: .1rem;
+        margin: 0;
+        padding: 1rem .75rem;
+        width: 100%;
+    }
+    .nav-icon{
+        align-content: center;
+    }
+    .hero h1{
+        font-size: 4rem;
+        font-weight: normal;
+    }
+    .hero p{
+        font-size: 1rem;
+    }
+    footer{
+        align-items: center;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 2.5rem 3rem 2rem;
+        text-align: left;
+    }
+    .plain-header h1{
+        font-size: 2.5rem;
+    }
+    .drag-cta{
+        padding: 6rem 3rem;
+    }
+
+    /***** home *****/
+    .sect1{
+        display: flex;
+    }
+    .sect1 .main-text{
+        background-image: linear-gradient(rgba(245, 243, 239, 0.7), rgba(245, 243, 239, 0.7)),url(assets/dragon_illust12.svg);
+        background-position: 90% 110%;
+        background-repeat: no-repeat;
+        background-size: 75%;
+        padding-bottom: 5rem;
+    }
+    .sect1-img{
+        display: block;
+    }
+    .sect1-img img{
+        max-width: 100%;
+        min-height: 100%;
+        object-fit: cover;
+        object-position: right;
+    }
+    .sect2{
+        background-image: linear-gradient(270deg, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0.9) 100%), url(assets/dragon12v3.jpg);
+        background-position: right 90%;
+    }
+    .big-btns{
+        align-self: center;
+        font-size: 1.5rem;
+        gap: 4rem;
+        min-height: 15rem;
+        position: relative;
+        top: -5rem;
+    }
+    .big-btn1, .big-btn2{
+        min-width: 25rem;
+        padding: 2rem;
+        width: 50%;
+    }
+    .sect2-text{
+        left: 8%;
+        margin: 5rem 0 3rem;
+        max-width: 25rem;
+        position: relative;
+        top: -2rem;
+        width: 25%;
+    }
+    .sect3{
+        background-image: none;
+        overflow: clip;
+        padding: 6rem 2rem;
+        position: relative;
+    }
+    .sect3 div{
+        position: relative;
+        z-index: 1;
+    }
+    .sect3 img{
+        bottom: -8%;
+        display: block;
+        opacity: 30%;
+        position: absolute;
+        height: 115%;
+        z-index: 0;
+    }
+    .side-img1{
+        left: -1rem;
+        transform: scaleX(-1);
+    }
+    .side-img2{
+        right: -1rem;
+    }
+    .sect3 div p{
+        font-size: 2rem;
+    }
+
+    /***** about *****/
+    .abt-sect1{
+        background-color: transparent;
+        margin: auto;
+        max-width: 50rem;
+        padding-bottom: 3rem;
+        position: relative;
+        width: 80%;
+    }
+    .abt-icons svg{
+        width: 3.5rem;
+    }
+    .abt-sect2{
+        gap: 1.5rem;
+        padding: 4rem;
+    }
+    .abt-sect2 h2{
+        font-size: 1.8rem;
+    }
+    .abt-sect2 ul{
+        max-width: 30rem;
+    }
+    .plain-header img{
+        display: block;
+        opacity: 30%;
+        position: absolute;
+        top: 4rem;
+        width: 30%;
+        z-index: -1;
+    }
+    .abt-img1{
+        left: -1rem;
+    }
+    .abt-img2{
+        right: -1rem;
+    }
+
+    /***** dragons *****/
+    #dragons-hero{
+        background-position: center;
+    }
+    #dragons-hero p, #dragons-hero .sect-btns{
+        max-width: 50rem;
+    }
+    .sect-btns a{
+        padding: .7rem 1rem ;
+    }
+    #drag-desc{
+        background-color: var(--primary);
+        flex-direction: row;
+    }
+    #drag-desc video{
+        align-self: center;
+        width: 60%;
+    }
+    #drag-desc .main-text{
+        background-image: linear-gradient(rgba(245, 243, 239, 0.7), rgba(245, 243, 239, 0.7)),url(assets/dragon_crouch.svg);
+        background-position: 105% 105%;
+        background-repeat: no-repeat;
+        background-size: 70%;
+        width: 40%;
+    }
+    #drag-dist{
+        align-items: center;
+        padding: 3rem 3.5rem 4.5rem;
+    }
+    .dist-content{
+        flex-direction: row;
+        gap: 1rem;
+    }
+    .col-2{
+        width: 80%;
+    }
+    .dist-content, #drag-dist h2{
+        max-width: 60rem;
+    }
+    #drag-dist h2{
+        width: 100%;
+    }
+    #drag-behav{
+        flex-direction: row-reverse;
+    }
+    #drag-behav .main-text{
+        background-image: linear-gradient(rgba(245, 243, 239, 0.7), rgba(245, 243, 239, 0.7)),url(assets/dragon_legless.svg);
+        background-position: 102% 102%;
+        background-repeat: no-repeat;
+        background-size: 50%;
+        width: 50%;
+    }
+    #drag-behav p{
+        max-width: 40rem;
+    }
+    .behav-img{
+        width: 50%;
+    }
+    .behav-img img{
+        max-width: 100%;
+        min-height: 100%;
+        object-fit: cover;
+        object-position: left;
+    }
+    .cards{
+        flex-direction: row;
+        margin: auto;
+        max-width: 70rem;
+    }
+    .card{
+        width: 33.33%;
+    }
+    #factvsfiction{
+        margin: auto;
+        max-width: 50rem;
+        padding-bottom: 2.5rem;
+    }
+
+    /***** categories *****/
+    #wyverns, #drakes, #seaserpents, #wyrms, #truedragons{
+        flex-direction: row-reverse;
+    }
+    #truedragons{
+        padding: 0;
+    }
+    .categories-main .main-text, .cons-sect1 .main-text, .category-img, .cons-img1, .cons-sect2 table, .cons-sect2 .main-text div{
+        width: 50%;
+    }
+    .category-img img, .cons-sect1 img{
+        max-width: 100%;
+        min-height: 100%;
+        object-fit: cover;
+    }
+    #wyverns img{
+        object-position: right;
+    }
+    #drakes img{
+        object-position: left;
+    }
+
+    /***** conservation *****/
+    .cons-sect1{
+        flex-direction: row;
+    }
+    .cons-sect2 .main-text{
+        flex-direction: row;
+        gap: 3rem;
+        padding-bottom: 2.5rem;
+    }
+    .cons-sect2 th{
+        padding: .5rem;
+    }
+    .cons-img2{
+        display: none;
+    }
+    .cons-img2-crop{
+        display: block;
+        padding: 0 3rem;
+    }
+    .cons-sect3{
+        display: flex;
+        flex-direction: row;
+        gap: 3rem;
+        max-width: 80rem;
+        padding: 2rem 3rem;
+    }
+    .cons-sect3 .main-text{
+        padding: 0;
+        width: 50%;
+    }
+    .cons-sect3 .main-text:nth-child(2){
+        background-image: linear-gradient(rgba(245, 243, 239, 0.7), rgba(245, 243, 239, 0.7)),url(assets/dragon_small.svg);
+        background-position: 90% bottom;
+        background-repeat: no-repeat;
+        background-size: 50%;
+    }
+    #species{
+        padding-bottom: 2.5rem;
+    }
+    #orgs{
+        justify-content: center;
+        padding: 6rem 0;
+    }
+    #orgs h2{
+        font-size: 1.8rem;
+        margin-bottom: .5rem;
+    }
+    #orgs p{
+        line-height: 1.5rem;
+        max-width: 50rem; 
+    }
+    #orgs ul{
+        flex-direction: row;
+        justify-content: center;
+        max-width: 60rem;
+    }
+    #orgs li{
+        align-items: center;
+        display: flex;
+        padding: .8rem 1rem;
+    }
+
+    /***** contact *****/
+    .contact-sect1{
+        align-items: flex-start;
+        flex-direction: row;
+        gap: 2rem;
+        justify-content: center;
+        margin: auto;
+        margin-bottom: 2rem;
+        max-width: 80rem;
+
+        background-position: 80% 70%;
+        background-size: 35%;
+    }
+    .contact-sect1 .main-text{
+        padding: 0;
+        width: 40%;
+    }
+    .quill-img{
+        margin-top: 2rem;
+        max-width: 28rem;
+    }
+}
